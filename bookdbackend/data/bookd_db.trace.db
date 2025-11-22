@@ -1,0 +1,9 @@
+2025-11-04 10:34:11.992997+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "EVENTS" not found; SQL statement:
+select * from events [42102-232]
+2025-11-04 11:08:43.271294+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "MOVIES" not found; SQL statement:
+select * from movies [42102-232]
+2025-11-07 14:12:55.817847+05:30 jdbc[14]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "BOOKINGS" not found; SQL statement:
+select * from bookings [42102-232]
